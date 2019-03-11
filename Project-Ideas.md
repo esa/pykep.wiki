@@ -8,7 +8,7 @@ This project is the first step to re-establish the GTOP in a new and modern onli
 
 The goal of this project is to make pykep ready to handle the new GTOP trajectory problems, i.e. functionality that allows a reliable verification and ranking of submitted solution. In particular, new features for multi-objective optimization are needed, to rank submitted solution along multiple dimensions (Delta-V, time of flight, maximum thrust, etc.).
 
-Constructing the set of optimal trade-offs ("Pareto-front") is of mayor importance in mission design, as it allows to select fly-by sequences or deep space maneuvers. However advanced search methods are needed to conquer the massive design space of possible trajectories. Consequently, performance evaluation metrics from the field of multi-objective optimization need to be accessible. These may include but are not limited to:
+Constructing the set of optimal trade-offs ("Pareto-front") is of mayor importance in mission design, as it allows to select fly-by sequences or deep space maneuvers according to flexible decision criteria. However, advanced search methods are needed to conquer the massive design space of possible trajectories. Consequently, performance evaluation metrics from the field of multi-objective optimization need to be accessible. These may include but are not limited to:
 
 * [(inverse) Generational distance](https://link.springer.com/chapter/10.1007/978-3-319-15892-1_8)
 * [Epsilon-dominance](http://www.cs.bham.ac.uk/~wbl/biblio/gecco2008/docs/p641.pdf)
