@@ -19,6 +19,8 @@ Furthermore, several evolutionary multi-objective optimization algorithms suitab
 * IBEA
 * Multi-objective PSO (MOPSO)
 
-While the implementation of this functionality is a precondition for the establishment of the GTOP portal, pykep will benefit from a stronger interface to [pagmo](https://esa.github.io/pagmo2/) to provide a multi-dimensional and more detailed view on trajectories.
+While the implementation of this functionality is a precondition for the establishment of the GTOP portal, pykep would already benefit from a stronger interface to [pagmo](https://esa.github.io/pagmo2/) to provide a multi-dimensional and more detailed perspective on trajectories.
 
-The performance of the multi-objective enhancements will be tested on a mission concept that will be documented and added as one or more examples to the list of advanced research topics to the [pykep documentation](https://esa.github.io/pykep/examples/index.html).
+Accuracy and reproducibility are essential and have to be ensured by extensive tests.
+
+To conclude this project, the multi-objective enhancements will be showcased on a mission concept to be added and documented as one (or more) examples to the list of advanced research topics to the [pykep documentation](https://esa.github.io/pykep/examples/index.html).
